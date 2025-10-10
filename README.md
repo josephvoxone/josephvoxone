@@ -1,16 +1,19 @@
 Hi 👋 My name is Joseph
 =======================
 
-Ionic Mobile Web Developer
+Software Engineer & Web3 Developer
 --------------------
 
-I am an experienced Hybrid Application Developer with fundamental knowledge of software planning and development. Have experience using IONIC with base Angular and Vue JS as modern Hybrid Mobile Framework.
+Experienced Software Engineer crafting pixel-perfect web & mobile experiences. From business automation to Web3 platforms, I build scalable solutions that drive innovation.
 
-* 🌍  I'm based in Indonesia
-* ✉️  You can contact me at [josephshandyharvian@gmail.com](mailto:josephshandyharvian@gmail.com)
-* 🚀  I'm currently working on [[Neovestor](https://www.japfacomfeed.co.id/id)](https://neovestor.com/)
-* 🧠  I'm learning Ionic, Angular, Vue.js and Reactjs
-* 🤝  I'm open to collaborating on Ionic Project or Mobile Web Apps
+* 🌍  Based in Surabaya, Indonesia
+* 💼  Currently: Software Engineer at Phision VC (Dubai - Remote)
+* 🚀  Working on: RWA Tokenization, Fleet Management, Web3 Apps
+* 🛠️  Tech Stack: React, TypeScript, Next.js, Node.js, Web3, AWS
+* 🧠  Learning: Advanced Blockchain, Microservices, System Design
+* 🤝  Open to: Web3 collaborations, SaaS projects, innovative startups
+* 📧  Contact: josephshandyharvian@gmail.com
+
 
 ### Skills
 
