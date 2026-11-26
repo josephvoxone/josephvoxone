@@ -5,9 +5,9 @@
 I ship production software end to end — from PostgreSQL schemas and Go/Rust backends to web and mobile clients, deployment, and operations. Based in **Indonesia (UTC+8)**, working remotely with global teams across Dubai, Europe, and APAC.
 
 ### What I've Built
-- **Phision VC (Dubai, Remote)** — Shipped 6 production apps across portfolio companies (**Karpous** RWA exchange, **Neovestor** React Native Web3 app, **Audalimo** luxury fleet ERP + **OCPP 1.6** EV charging server for 20+ chargers), plus **UP/ONLY** trading infrastructure and a **Rust** desktop-to-backend service.
+- **Phision VC (Dubai, Remote)** — Shipped 6 production apps across portfolio companies (**Karpous** RWA exchange, **Neovestor** React Native Web3 app, **Audalimo** luxury fleet ERP + **OCPP 1.6** EV charging server for 20+ chargers), plus **[UP/ONLY](https://uponlytrader.ai)** trading intelligence infrastructure and a **Rust** desktop-to-backend service.
 - **Kuakal (Multi-Tenant Accounting SaaS)** — Go, PostgreSQL (row-level security, append-only double-entry ledger, 479 migrations in production), Next.js, and an AI chat assistant that exposes router actions safely with tenant permissions and quotas.
-- **Hai Berau** — Consumer commerce & local app built with Expo / React Native and a Go API, scaled to **100,000+ users**.
+- **Hai Berau (Public Beta — Google Play & Web)** — Local super-app for Berau Regency built with **Expo SDK 57 / React Native 0.86**, **Go 1.26 API**, PostgreSQL, and a **Next.js 16** admin console (jobs, gigs, local marketplace, events, travel, and E2E encrypted chat).
 - **Shotweave** (`public`) — Self-hosted AI story video pipeline (storyboard, keyframes, dubbing, word-synced captions, FFmpeg assembly) built with Fastify, React, TypeScript, and MCP.
 - **PT Japfa Comfeed & Codext GmbH (Germany, Remote)** — Enterprise POS (1,000+ tx/day), loyalty app (5,000+ users), omnichannel CRM (-60% response time), and 4 IoT/consumer apps for the German market.
 
