@@ -7,7 +7,8 @@ I ship production software end to end — from PostgreSQL schemas and Go/Rust ba
 ### What I've Built
 - **Phision VC (Dubai, Remote)** — Shipped 6 production apps across portfolio companies (**Karpous** RWA exchange, **Neovestor** React Native Web3 app, **Audalimo** luxury fleet ERP + **OCPP 1.6** EV charging server for 20+ chargers), plus **UP/ONLY** trading infrastructure and a **Rust** desktop-to-backend service.
 - **Kuakal (Multi-Tenant Accounting SaaS)** — Go, PostgreSQL (row-level security, append-only double-entry ledger, 479 migrations in production), Next.js, and an AI chat assistant that exposes router actions safely with tenant permissions and quotas.
-- **LoveBerau** — Consumer commerce app built with Expo / React Native and a Go API, scaled to **100,000+ users**.
+- **affectUI (`ui.nirmalab.com`)** — Agent-ready UI library (150+ components, screens, animated illustrations, and motion primitives for AI products).
+- **Hai Berau** — Consumer commerce & local app built with Expo / React Native and a Go API, scaled to **100,000+ users**.
 - **Shotweave** (`public`) — Self-hosted AI story video pipeline (storyboard, keyframes, dubbing, word-synced captions, FFmpeg assembly) built with Fastify, React, TypeScript, and MCP.
 - **PT Japfa Comfeed & Codext GmbH (Germany, Remote)** — Enterprise POS (1,000+ tx/day), loyalty app (5,000+ users), omnichannel CRM (-60% response time), and 4 IoT/consumer apps for the German market.
 
