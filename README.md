@@ -1,38 +1,24 @@
-Hi 👋 My name is Joseph
-=======================
+# Hi, I'm Joseph Shandy Harvian
 
-Software Engineer & Web3 Developer
---------------------
+**Senior Full-Stack & Product Engineer (7+ years)** · **Go · TypeScript · React · Next.js · React Native (Expo) · Rust · PostgreSQL**
 
-Experienced Software Engineer crafting pixel-perfect web & mobile experiences. From business automation to Web3 platforms, I build scalable solutions that drive innovation.
+I ship production software end to end — from PostgreSQL schemas and Go/Rust backends to web and mobile clients, deployment, and operations. Based in **Indonesia (UTC+8)**, working remotely with global teams across Dubai, Europe, and APAC.
 
-* 🌍  Based in Surabaya, Indonesia
-* 💼  Currently: Software Engineer at Phision VC (Dubai - Remote)
-* 🚀  Working on: RWA Tokenization, Fleet Management, Web3 Apps
-* 🛠️  Tech Stack: React, TypeScript, Next.js, Node.js, Web3, AWS
-* 🧠  Learning: Advanced Blockchain, Microservices, System Design
-* 🤝  Open to: Web3 collaborations, SaaS projects, innovative startups
-* 📧  Contact: josephshandyharvian@gmail.com
+### What I've Built
+- **Phision VC (Dubai, Remote)** — Shipped 6 production apps across portfolio companies (**Karpous** RWA exchange, **Neovestor** React Native Web3 app, **Audalimo** luxury fleet ERP + **OCPP 1.6** EV charging server for 20+ chargers), plus **UP/ONLY** trading infrastructure and a **Rust** desktop-to-backend service.
+- **Kuakal (Multi-Tenant Accounting SaaS)** — Go, PostgreSQL (row-level security, append-only double-entry ledger, 479 migrations in production), Next.js, and an AI chat assistant that exposes router actions safely with tenant permissions and quotas.
+- **LoveBerau** — Consumer commerce app built with Expo / React Native and a Go API, scaled to **100,000+ users**.
+- **Shotweave** (`public`) — Self-hosted AI story video pipeline (storyboard, keyframes, dubbing, word-synced captions, FFmpeg assembly) built with Fastify, React, TypeScript, and MCP.
+- **PT Japfa Comfeed & Codext GmbH (Germany, Remote)** — Enterprise POS (1,000+ tx/day), loyalty app (5,000+ users), omnichannel CRM (-60% response time), and 4 IoT/consumer apps for the German market.
 
+### Core Stack
+- **Languages:** Go, TypeScript, JavaScript, Rust, SQL, Python
+- **Backend & Data:** PostgreSQL (RLS), Redis, GraphQL, REST, WebSocket, OCPP 1.6, Node.js, NestJS, Fastify, Express
+- **Frontend & Mobile:** React, Next.js, React Native, Expo, Vue, Astro, Tailwind CSS, Zustand, TanStack Query
+- **Infra & AI Tooling:** Docker, GitHub Actions, Cloudflare Workers/Pages, AWS (EC2, S3, Lambda), Playwright, MCP servers, Claude Code, Codex
 
-### Skills
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="Javascript" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="Typescript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://angular.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" width="36" height="36" alt="Angular" /></a>
-<a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vuejs-colored.svg" width="36" height="36" alt="Vue" /></a>
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a>
-<a href="https://www.oracle.com/uk/index.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/oracle-colored.svg" width="36" height="36" alt="Oracle" /></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-<a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg" width="36" height="36" alt="Lavarel" /></a>
-<a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a>
-<a href="adobe.com/uk/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored.svg" width="36" height="36" alt="Illustrator" /></a>
-</p>
-
-
-### Socials
-
-<p align="left"> <a href="https://www.github.com/josephvoxone" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="http://www.instagram.com/josephvoxone" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/joseph-shandy" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a></p>
+### Links
+- Portfolio & Resume: [joseph.nirmalab.com](https://joseph.nirmalab.com) · [Resume](https://joseph.nirmalab.com/resume)
+- LinkedIn: [linkedin.com/in/joseph-shandy](https://www.linkedin.com/in/joseph-shandy)
+- X: [@josephvoxone](https://x.com/josephvoxone)
+- Email: `josephshandyharvian@gmail.com`
